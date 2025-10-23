@@ -1,0 +1,5 @@
+{
+  "name": "TIMER di VOLO",
+  "description": "Un timer circolare per il conto alla rovescia con avvisi vocali generati tramite intelligenza artificiale, pensato per simulazioni di volo.",
+  "requestFramePermissions": []
+}
